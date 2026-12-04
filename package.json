@@ -5,9 +5,7 @@
   "unity": "2022.3",
   "description": "Handy utilities that fixes some bugs, some strange behaviors I found in Unity, and some other debugging tools.",
   "changelogUrl": "https://github.com/BluWizard10/Editor-Utilities/blob/main/CHANGELOG.md",
-  "dependencies": {
-    "com.unity.ugui": "2.0.0"
-  },
+  "dependencies": {},
   "gitDependencies": {},
   "vpmDependencies": {},
   "author": {
