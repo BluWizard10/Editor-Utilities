@@ -14,7 +14,7 @@ using System.Linq;
 // 
 // Hopefully this script will be useless when VRChat actually prioritizes fixing this bug. But it's here anyways just in case.
 
-namespace BluUtilities
+namespace BluWizard.Utilities
 {
     public static class FindAlphaAnimatingClips
     {

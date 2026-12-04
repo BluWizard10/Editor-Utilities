@@ -1,6 +1,6 @@
 {
     "name": "BluUtilities.Editor",
-    "rootNamespace": "BluUtilities",
+    "rootNamespace": "BluWizard.Utilities",
     "references": [
         "GUID:20f11baefc80dd14fa04bb4a6356c567"
     ],

@@ -1,6 +1,6 @@
 {
     "name": "BluUtilities.LocalAudio",
-    "rootNamespace": "BluUtilities.LocalAudio",
+    "rootNamespace": "BluWizard.Utilities",
     "references": [],
     "includePlatforms": [],
     "excludePlatforms": [],

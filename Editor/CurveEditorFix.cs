@@ -5,7 +5,7 @@ using UnityEngine;
 
 // Script Designed by BluWizard LABS. https://bluwizard.net
 
-namespace BluUtilities.CurveEditorSizer
+namespace BluWizard.Utilities
 {
     [FilePath("ProjectSettings/BluUtilities.CurveEditorSizer.asset", FilePathAttribute.Location.ProjectFolder)]
     public class CurveEditorSizerSettings : ScriptableSingleton<CurveEditorSizerSettings>

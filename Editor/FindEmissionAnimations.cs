@@ -8,7 +8,7 @@ using System.Linq;
 // Use this if for some reason that they're being animated in a Poiyomi material when they're not supposed to.
 // Running the script will throw all detected animation clips interfering with these properties directly into the console.
 
-namespace BluUtilities.FindEmissionAnimations
+namespace BluWizard.Utilities
 {
     public static class FindEmissionAnimations
     {

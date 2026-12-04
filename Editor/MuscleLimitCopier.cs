@@ -6,7 +6,7 @@ using UnityEditor;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace BluUtilities.MuscleLimitCopier
+namespace BluWizard.Utilities
 {
     public class MuscleLimitCopier : EditorWindow
     {

@@ -1,3 +1,7 @@
+# [0.3.0]
+- Added TMPAutoImporter helper (moved over from net.bluwizard.source).
+- Updated Namespaces.
+
 # [0.2.0]
 - Added a Local Audio Player that hooks to Audio Link, used solely for testing from local audio files (instead of streaming them from the web).
 - Added Muscle Limit Copier, to make it somewhat easier for myself to copy Muscle values from one FBX to another.

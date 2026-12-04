@@ -6,7 +6,7 @@ using UnityEngine;
 
 // Script designed by BluWizard LABS. https://bluwizard.net
 
-namespace BluUtilities.LocalAudio
+namespace BluWizard.Utilities
 {
     [CustomEditor(typeof(LocalAudioPlayer))]
     internal class LocalAudioPlayerEditor : Editor

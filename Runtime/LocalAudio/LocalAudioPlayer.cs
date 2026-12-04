@@ -18,7 +18,7 @@ using Object = UnityEngine.Object;
 // When using the AudioLinkAvatar prefab, disable its EditorAudioPlayer / ytdlpPlayer object first, since
 // it plays into the same AudioSource.
 
-namespace BluUtilities.LocalAudio
+namespace BluWizard.Utilities
 {
     [AddComponentMenu("BluWizard LABS/Local Audio Player")]
     [DisallowMultipleComponent]
