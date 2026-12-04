@@ -1,3 +1,6 @@
+# [0.4.0]
+- Added Animator Pane Width Fix, making the Animator window remember the width of the Layers/Parameters panel again in Unity 6 instead of resetting itself to a narrow 153px every time it opens.
+
 # [0.3.0]
 - Added TMPAutoImporter helper (moved over from net.bluwizard.source).
 - Updated Namespaces.
