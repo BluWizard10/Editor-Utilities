@@ -1,3 +1,6 @@
+# [0.4.1]
+- Fixed compiler error in Unity 2022. Whoops!
+
 # [0.4.0]
 - Added Animator Pane Width Fix, making the Animator window remember the width of the Layers/Parameters panel again in Unity 6 instead of resetting itself to a narrow 153px every time it opens.
 
