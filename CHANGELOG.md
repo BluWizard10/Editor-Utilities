@@ -1,3 +1,6 @@
+# [0.4.2]
+- Added a fix to an annoying Unity bug (THAT UNITY WON'T FIX) that causes a value of 1,000+ points to throw when dragging off the edge of the screen (Windows Only). [Issue UUM-76890](https://issuetracker.unity.com/issues/15418/changing-the-value-in-ui-builder-by-dragging-increases-it-by-a-few-thousand-points-when-reaching-the-borders-of-the-screen).
+
 # [0.4.1]
 - Fixed compiler error in Unity 2022. Whoops!
 
